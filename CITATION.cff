@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the ITRDB-Date benchmark, please cite the paper below."
+title: "ITRDB-Date and DendroMatch: code for learning to crossdate tree rings"
+authors:
+  - family-names: Amin
+    given-names: Rohul
+    affiliation: "Bangladesh Army University of Science and Technology; Rajshahi University of Engineering and Technology"
+  - family-names: Aktar
+    given-names: Sumya
+    affiliation: "Bangladesh Army University of Science and Technology; Rajshahi University of Engineering and Technology"
+  - family-names: Rana
+    given-names: Md. Mehedi Rahman
+    affiliation: "Bangladesh Army University of Science and Technology"
+license: MIT
+date-released: 2026-12-10
+preferred-citation:
+  type: article
+  title: "Learning to crossdate tree rings: a global benchmark and an evidence-pooling network"
+  authors:
+    - family-names: Amin
+      given-names: Rohul
+    - family-names: Aktar
+      given-names: Sumya
+    - family-names: Rana
+      given-names: Md. Mehedi Rahman
+  year: 2026
